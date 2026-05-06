@@ -13,6 +13,12 @@ declare global { interface Window { Telegram?: { WebApp?: TelegramWebApp } } }
 
 export function useTelegram() {
   const webApp = window.Telegram?.WebApp;
+  if (webApp?.themeParams) {
+    const root = document.documentElement;
+    for (const [key, value] of Object.entries(webApp.themeParams)) {
+      if (value) root.style.setProperty('--tg-theme-' + key.replace(/_/g, '-'), value);
+    }
+  }
   return {
     webApp,
     initData: webApp?.initData ?? '',
@@ -21,4 +27,3 @@ export function useTelegram() {
     haptic: (style: 'light' | 'medium' | 'heavy' = 'light') => webApp?.HapticFeedback?.impactOccurred(style)
   };
 }
-

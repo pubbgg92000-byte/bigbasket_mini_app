@@ -31,8 +31,18 @@ export type Product = {
   name: string;
   price: number;
   unit: string;
+  category: string;
+  inStock: boolean;
   imageUrl?: string;
 };
 
 export type CartItem = Product & { quantity: number };
 
+export type Order = {
+  id: string;
+  sessionId: string;
+  items: CartItem[];
+  total: number;
+  status: 'confirmed';
+  createdAt: string;
+};

@@ -89,9 +89,10 @@ export function App() {
     setBusy(true);
     try {
       const order = await proxyApi.checkout(session.token);
-      setOrderId(order.orderId);
+      setOrderId(order.id);
       setCart([]);
       tg.haptic('medium');
+      setToast('Order placed');
     } catch (err) {
       setToast(err instanceof Error ? err.message : 'Unable to checkout');
     } finally {
@@ -99,6 +100,7 @@ export function App() {
     }
   }
 
+  if (session.loading && !products.length) return <main className="mx-auto min-h-screen max-w-md p-4"><Loader /></main>;
   if (!session.token) return <main className="mx-auto min-h-screen max-w-md p-4"><LoginStatus loading={session.loading} error={session.error} onLogin={session.login} /></main>;
 
   return <main className="mx-auto min-h-screen max-w-md space-y-5 p-4 pb-8">
@@ -110,4 +112,3 @@ export function App() {
     <Toast message={toast} tone={toast.includes('Unable') ? 'error' : 'success'} />
   </main>;
 }
-

@@ -62,8 +62,15 @@ export const sessionManager = {
     return row ? toSession(row) : null;
   },
 
+  refresh(token: string): Session | null {
+    const session = this.getByToken(token);
+    if (!session) return null;
+    const nextToken = jwt.sign({ sid: session.id, sub: session.telegramUserId }, jwtSecret, { expiresIn: '7d' });
+    db.prepare('UPDATE sessions SET token = ? WHERE id = ?').run(nextToken, session.id);
+    return { ...session, token: nextToken };
+  },
+
   close(): void {
     db.close();
   }
 };
-

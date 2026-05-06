@@ -7,11 +7,10 @@ export function Home({ products, onAdd, busy }: Props) {
   return <section className="space-y-3">
     <div>
       <h1 className="text-xl font-semibold">Fresh picks</h1>
-      <p className="mt-1 text-sm text-hint">Browse the mock catalog through the backend proxy.</p>
+      <p className="mt-1 text-sm text-hint">Browse products through the backend proxy.</p>
     </div>
     <div className="space-y-3">
       {products.map((product) => <ProductCard key={product.id} product={product} onAdd={onAdd} busy={busy} />)}
     </div>
   </section>;
 }
-
