@@ -1,0 +1,13 @@
+{
+  "name": "s2dee",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "dev:sheet": "GOOGLE_SHEET_CSV_URL=$GOOGLE_SHEET_CSV_URL node server.js",
+    "dev:live": "LIVE_API_ORIGIN=https://codesnation.xyz node server.js",
+    "dev:live:key": "LIVE_API_ORIGIN=https://codesnation.xyz LIVE_ACCESS_KEY=$LIVE_ACCESS_KEY node server.js",
+    "start": "node server.js"
+  }
+}

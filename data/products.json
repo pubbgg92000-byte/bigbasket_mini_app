@@ -1,0 +1,3745 @@
+[
+  {
+    "id": "sku_0001",
+    "brand": "Quick Pick",
+    "name": "Tomato Local",
+    "size": "1 kg",
+    "price": 150,
+    "mrp": 181,
+    "discount": 17,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Tomato%20Local",
+    "rating": 4.9,
+    "stock": 7,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0002",
+    "brand": "PureNest",
+    "name": "Potato",
+    "size": "Pack of 2",
+    "price": 101,
+    "mrp": 117,
+    "discount": 14,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Potato",
+    "rating": 4.4,
+    "stock": 50,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0003",
+    "brand": "S2Dee Fresh",
+    "name": "Onion",
+    "size": "Pack of 2",
+    "price": 107,
+    "mrp": 127,
+    "discount": 16,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Onion",
+    "rating": 4.4,
+    "stock": 48,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0004",
+    "brand": "Daily Good",
+    "name": "Carrot",
+    "size": "100 g",
+    "price": 135,
+    "mrp": 169,
+    "discount": 20,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Carrot",
+    "rating": 4.6,
+    "stock": 60,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0005",
+    "brand": "Urban Harvest",
+    "name": "Cauliflower",
+    "size": "1 L",
+    "price": 207,
+    "mrp": 288,
+    "discount": 28,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Cauliflower",
+    "rating": 3.9,
+    "stock": 20,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0006",
+    "brand": "Home Pantry",
+    "name": "Cabbage",
+    "size": "1 kg",
+    "price": 180,
+    "mrp": 247,
+    "discount": 27,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Cabbage",
+    "rating": 4.9,
+    "stock": 77,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0007",
+    "brand": "Quick Pick",
+    "name": "Beans",
+    "size": "500 g",
+    "price": 175,
+    "mrp": 243,
+    "discount": 28,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Beans",
+    "rating": 4.8,
+    "stock": 68,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0008",
+    "brand": "PureNest",
+    "name": "Capsicum Green",
+    "size": "1 kg",
+    "price": 291,
+    "mrp": 485,
+    "discount": 40,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Capsicum%20Green",
+    "rating": 4.5,
+    "stock": 56,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0009",
+    "brand": "S2Dee Fresh",
+    "name": "Capsicum Red",
+    "size": "500 g",
+    "price": 286,
+    "mrp": 485,
+    "discount": 41,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Capsicum%20Red",
+    "rating": 4.4,
+    "stock": 47,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0010",
+    "brand": "Daily Good",
+    "name": "Cucumber",
+    "size": "Pack of 4",
+    "price": 259,
+    "mrp": 432,
+    "discount": 40,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Cucumber",
+    "rating": 4.1,
+    "stock": 24,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0011",
+    "brand": "Urban Harvest",
+    "name": "Beetroot",
+    "size": "100 g",
+    "price": 276,
+    "mrp": 484,
+    "discount": 43,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Beetroot",
+    "rating": 4.2,
+    "stock": 29,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0012",
+    "brand": "Home Pantry",
+    "name": "Brinjal Purple",
+    "size": "Pack of 2",
+    "price": 39,
+    "mrp": 43,
+    "discount": 7,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Brinjal%20Purple",
+    "rating": 4.9,
+    "stock": 76,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0013",
+    "brand": "Quick Pick",
+    "name": "Ladies Finger",
+    "size": "Pack of 2",
+    "price": 45,
+    "mrp": 49,
+    "discount": 9,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Ladies%20Finger",
+    "rating": 4.9,
+    "stock": 74,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0014",
+    "brand": "PureNest",
+    "name": "Bottle Gourd",
+    "size": "Pack of 2",
+    "price": 51,
+    "mrp": 57,
+    "discount": 11,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Bottle%20Gourd",
+    "rating": 4.9,
+    "stock": 72,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0015",
+    "brand": "S2Dee Fresh",
+    "name": "Ridge Gourd",
+    "size": "Pack of 2",
+    "price": 57,
+    "mrp": 66,
+    "discount": 13,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Ridge%20Gourd",
+    "rating": 4.9,
+    "stock": 70,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0016",
+    "brand": "Daily Good",
+    "name": "Bitter Gourd",
+    "size": "100 g",
+    "price": 85,
+    "mrp": 102,
+    "discount": 17,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Bitter%20Gourd",
+    "rating": 3.8,
+    "stock": 82,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0017",
+    "brand": "Urban Harvest",
+    "name": "Drumstick",
+    "size": "Pack of 2",
+    "price": 69,
+    "mrp": 83,
+    "discount": 17,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Drumstick",
+    "rating": 4.9,
+    "stock": 66,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0018",
+    "brand": "Home Pantry",
+    "name": "Curry Leaves",
+    "size": "500 g",
+    "price": 119,
+    "mrp": 155,
+    "discount": 23,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Curry%20Leaves",
+    "rating": 4,
+    "stock": 12,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0019",
+    "brand": "Quick Pick",
+    "name": "Coriander Leaves",
+    "size": "Pack of 2",
+    "price": 180,
+    "mrp": 257,
+    "discount": 30,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Coriander%20Leaves",
+    "rating": 4.5,
+    "stock": 45,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0020",
+    "brand": "PureNest",
+    "name": "Palak",
+    "size": "1 L",
+    "price": 76,
+    "mrp": 97,
+    "discount": 22,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Palak",
+    "rating": 4.8,
+    "stock": 53,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0021",
+    "brand": "S2Dee Fresh",
+    "name": "Methi Leaves",
+    "size": "500 ml",
+    "price": 170,
+    "mrp": 250,
+    "discount": 32,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Methi%20Leaves",
+    "rating": 4.3,
+    "stock": 27,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0022",
+    "brand": "Daily Good",
+    "name": "Green Chilli",
+    "size": "1 L",
+    "price": 187,
+    "mrp": 288,
+    "discount": 35,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Green%20Chilli",
+    "rating": 4.4,
+    "stock": 32,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0023",
+    "brand": "Urban Harvest",
+    "name": "Ginger",
+    "size": "250 g",
+    "price": 138,
+    "mrp": 203,
+    "discount": 32,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Ginger",
+    "rating": 3.9,
+    "stock": 75,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0024",
+    "brand": "Home Pantry",
+    "name": "Garlic",
+    "size": "500 g",
+    "price": 155,
+    "mrp": 238,
+    "discount": 35,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Garlic",
+    "rating": 4,
+    "stock": 80,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0025",
+    "brand": "Quick Pick",
+    "name": "Sweet Corn",
+    "size": "Pack of 2",
+    "price": 216,
+    "mrp": 372,
+    "discount": 42,
+    "category": "Vegetables",
+    "image": "https://placehold.co/520x390/e8f6ec/1f7a4d.png?text=Sweet%20Corn",
+    "rating": 4.5,
+    "stock": 33,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0026",
+    "brand": "S2Dee Fresh",
+    "name": "Banana Robusta",
+    "size": "500 ml",
+    "price": 172,
+    "mrp": 212,
+    "discount": 19,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Banana%20Robusta",
+    "rating": 3.8,
+    "stock": 21,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0027",
+    "brand": "Daily Good",
+    "name": "Apple Royal Gala",
+    "size": "Pack of 4",
+    "price": 211,
+    "mrp": 278,
+    "discount": 24,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Apple%20Royal%20Gala",
+    "rating": 4.1,
+    "stock": 40,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0028",
+    "brand": "Urban Harvest",
+    "name": "Orange Nagpur",
+    "size": "1 L",
+    "price": 195,
+    "mrp": 257,
+    "discount": 24,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Orange%20Nagpur",
+    "rating": 3.9,
+    "stock": 24,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0029",
+    "brand": "Home Pantry",
+    "name": "Pomegranate",
+    "size": "500 ml",
+    "price": 190,
+    "mrp": 253,
+    "discount": 25,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Pomegranate",
+    "rating": 3.8,
+    "stock": 15,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0030",
+    "brand": "Quick Pick",
+    "name": "Watermelon",
+    "size": "500 ml",
+    "price": 196,
+    "mrp": 268,
+    "discount": 27,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Watermelon",
+    "rating": 3.8,
+    "stock": 13,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0031",
+    "brand": "PureNest",
+    "name": "Papaya",
+    "size": "500 g",
+    "price": 169,
+    "mrp": 228,
+    "discount": 26,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Papaya",
+    "rating": 4.8,
+    "stock": 70,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0032",
+    "brand": "S2Dee Fresh",
+    "name": "Mango Banganapalli",
+    "size": "1 L",
+    "price": 318,
+    "mrp": 539,
+    "discount": 41,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Mango%20Banganapalli",
+    "rating": 4.8,
+    "stock": 79,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0033",
+    "brand": "Daily Good",
+    "name": "Kiwi",
+    "size": "500 g",
+    "price": 181,
+    "mrp": 259,
+    "discount": 30,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Kiwi",
+    "rating": 4.8,
+    "stock": 66,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0034",
+    "brand": "Urban Harvest",
+    "name": "Pear Green",
+    "size": "100 g",
+    "price": 264,
+    "mrp": 433,
+    "discount": 39,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Pear%20Green",
+    "rating": 4.2,
+    "stock": 33,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0035",
+    "brand": "Home Pantry",
+    "name": "Muskmelon",
+    "size": "100 g",
+    "price": 270,
+    "mrp": 458,
+    "discount": 41,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Muskmelon",
+    "rating": 4.2,
+    "stock": 31,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0036",
+    "brand": "Quick Pick",
+    "name": "Dragon Fruit",
+    "size": "1 pc",
+    "price": 320,
+    "mrp": 604,
+    "discount": 47,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Dragon%20Fruit",
+    "rating": 4.6,
+    "stock": 57,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0037",
+    "brand": "PureNest",
+    "name": "Guava",
+    "size": "Pack of 2",
+    "price": 260,
+    "mrp": 456,
+    "discount": 43,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Guava",
+    "rating": 4,
+    "stock": 13,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0038",
+    "brand": "S2Dee Fresh",
+    "name": "Grapes Green",
+    "size": "1 L",
+    "price": 34,
+    "mrp": 38,
+    "discount": 8,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Grapes%20Green",
+    "rating": 4.8,
+    "stock": 67,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0039",
+    "brand": "Daily Good",
+    "name": "Pineapple",
+    "size": "1 pc",
+    "price": 18,
+    "mrp": 22,
+    "discount": 8,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Pineapple",
+    "rating": 4.6,
+    "stock": 51,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0040",
+    "brand": "Urban Harvest",
+    "name": "Sapota",
+    "size": "500 g",
+    "price": 322,
+    "mrp": 350,
+    "discount": 8,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Sapota",
+    "rating": 4.4,
+    "stock": 35,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0041",
+    "brand": "Home Pantry",
+    "name": "Strawberry",
+    "size": "Pack of 2",
+    "price": 63,
+    "mrp": 74,
+    "discount": 15,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Strawberry",
+    "rating": 4.9,
+    "stock": 68,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0042",
+    "brand": "Quick Pick",
+    "name": "Blueberry",
+    "size": "Pack of 2",
+    "price": 69,
+    "mrp": 83,
+    "discount": 17,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Blueberry",
+    "rating": 4.9,
+    "stock": 66,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0043",
+    "brand": "PureNest",
+    "name": "Avocado",
+    "size": "1 L",
+    "price": 64,
+    "mrp": 78,
+    "discount": 18,
+    "category": "Fruits",
+    "image": "https://placehold.co/520x390/fff2df/cc5f18.png?text=Avocado",
+    "rating": 4.8,
+    "stock": 57,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0044",
+    "brand": "PureNest",
+    "name": "Toned Milk",
+    "size": "250 g",
+    "price": 128,
+    "mrp": 151,
+    "discount": 15,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Toned%20Milk",
+    "rating": 4.7,
+    "stock": 73,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0045",
+    "brand": "S2Dee Fresh",
+    "name": "Full Cream Milk",
+    "size": "Pack of 2",
+    "price": 200,
+    "mrp": 260,
+    "discount": 23,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Full%20Cream%20Milk",
+    "rating": 4,
+    "stock": 33,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0046",
+    "brand": "Daily Good",
+    "name": "Curd",
+    "size": "1 L",
+    "price": 96,
+    "mrp": 113,
+    "discount": 15,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Curd",
+    "rating": 4.3,
+    "stock": 41,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0047",
+    "brand": "Urban Harvest",
+    "name": "Paneer",
+    "size": "100 g",
+    "price": 135,
+    "mrp": 169,
+    "discount": 20,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Paneer",
+    "rating": 4.6,
+    "stock": 60,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0048",
+    "brand": "Home Pantry",
+    "name": "Butter",
+    "size": "250 g",
+    "price": 152,
+    "mrp": 197,
+    "discount": 23,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Butter",
+    "rating": 4.7,
+    "stock": 65,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0049",
+    "brand": "Quick Pick",
+    "name": "Cheese Slices",
+    "size": "100 g",
+    "price": 246,
+    "mrp": 367,
+    "discount": 33,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Cheese%20Slices",
+    "rating": 4.2,
+    "stock": 39,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0050",
+    "brand": "PureNest",
+    "name": "Ghee",
+    "size": "250 g",
+    "price": 164,
+    "mrp": 225,
+    "discount": 27,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Ghee",
+    "rating": 4.7,
+    "stock": 61,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0051",
+    "brand": "S2Dee Fresh",
+    "name": "Lassi",
+    "size": "1 kg",
+    "price": 192,
+    "mrp": 278,
+    "discount": 31,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Lassi",
+    "rating": 4.9,
+    "stock": 73,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0052",
+    "brand": "Daily Good",
+    "name": "Flavoured Milk",
+    "size": "1 pc",
+    "price": 308,
+    "mrp": 540,
+    "discount": 43,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Flavoured%20Milk",
+    "rating": 4.6,
+    "stock": 61,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0053",
+    "brand": "Urban Harvest",
+    "name": "Greek Yogurt",
+    "size": "1 kg",
+    "price": 303,
+    "mrp": 541,
+    "discount": 44,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Greek%20Yogurt",
+    "rating": 4.5,
+    "stock": 52,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0054",
+    "brand": "Home Pantry",
+    "name": "Cream",
+    "size": "1 L",
+    "price": 243,
+    "mrp": 405,
+    "discount": 40,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Cream",
+    "rating": 3.9,
+    "stock": 8,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0055",
+    "brand": "Quick Pick",
+    "name": "Buttermilk",
+    "size": "1 kg",
+    "price": 315,
+    "mrp": 606,
+    "discount": 48,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Buttermilk",
+    "rating": 4.5,
+    "stock": 48,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0056",
+    "brand": "PureNest",
+    "name": "Cheese Cubes",
+    "size": "1 L",
+    "price": 34,
+    "mrp": 38,
+    "discount": 8,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Cheese%20Cubes",
+    "rating": 4.8,
+    "stock": 67,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Fresh"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0057",
+    "brand": "S2Dee Fresh",
+    "name": "Milkshake",
+    "size": "1 pc",
+    "price": 18,
+    "mrp": 22,
+    "discount": 8,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Milkshake",
+    "rating": 4.6,
+    "stock": 51,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Fresh"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0058",
+    "brand": "Daily Good",
+    "name": "Probiotic Curd",
+    "size": "250 g",
+    "price": 90,
+    "mrp": 107,
+    "discount": 16,
+    "category": "Dairy",
+    "image": "https://placehold.co/520x390/edf6ff/2463a6.png?text=Probiotic%20Curd",
+    "rating": 3.9,
+    "stock": 11,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Fresh"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0059",
+    "brand": "S2Dee Fresh",
+    "name": "Sandwich Bread",
+    "size": "500 ml",
+    "price": 172,
+    "mrp": 212,
+    "discount": 19,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Sandwich%20Bread",
+    "rating": 3.8,
+    "stock": 21,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0060",
+    "brand": "Daily Good",
+    "name": "Brown Bread",
+    "size": "1 kg",
+    "price": 156,
+    "mrp": 193,
+    "discount": 19,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Brown%20Bread",
+    "rating": 4.9,
+    "stock": 5,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0061",
+    "brand": "Urban Harvest",
+    "name": "Pav Buns",
+    "size": "250 g",
+    "price": 140,
+    "mrp": 173,
+    "discount": 19,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Pav%20Buns",
+    "rating": 4.7,
+    "stock": 69,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0062",
+    "brand": "Home Pantry",
+    "name": "Burger Buns",
+    "size": "500 ml",
+    "price": 190,
+    "mrp": 253,
+    "discount": 25,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Burger%20Buns",
+    "rating": 3.8,
+    "stock": 15,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0063",
+    "brand": "Quick Pick",
+    "name": "Fruit Cake",
+    "size": "500 ml",
+    "price": 196,
+    "mrp": 268,
+    "discount": 27,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Fruit%20Cake",
+    "rating": 3.8,
+    "stock": 13,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0064",
+    "brand": "PureNest",
+    "name": "Croissant",
+    "size": "500 ml",
+    "price": 202,
+    "mrp": 285,
+    "discount": 29,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Croissant",
+    "rating": 3.8,
+    "stock": 11,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0065",
+    "brand": "S2Dee Fresh",
+    "name": "Garlic Bread",
+    "size": "100 g",
+    "price": 252,
+    "mrp": 388,
+    "discount": 35,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Garlic%20Bread",
+    "rating": 4.2,
+    "stock": 37,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0066",
+    "brand": "Daily Good",
+    "name": "Rusk",
+    "size": "500 g",
+    "price": 181,
+    "mrp": 259,
+    "discount": 30,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Rusk",
+    "rating": 4.8,
+    "stock": 66,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0067",
+    "brand": "Urban Harvest",
+    "name": "Muffins",
+    "size": "1 L",
+    "price": 231,
+    "mrp": 361,
+    "discount": 36,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Muffins",
+    "rating": 3.9,
+    "stock": 12,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0068",
+    "brand": "Home Pantry",
+    "name": "Pizza Base",
+    "size": "250 g",
+    "price": 281,
+    "mrp": 484,
+    "discount": 42,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Pizza%20Base",
+    "rating": 4.3,
+    "stock": 38,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0069",
+    "brand": "Quick Pick",
+    "name": "Cookies",
+    "size": "Pack of 4",
+    "price": 265,
+    "mrp": 457,
+    "discount": 42,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Cookies",
+    "rating": 4.1,
+    "stock": 22,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0070",
+    "brand": "PureNest",
+    "name": "Tea Cake",
+    "size": "250 g",
+    "price": 293,
+    "mrp": 543,
+    "discount": 46,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Tea%20Cake",
+    "rating": 4.3,
+    "stock": 34,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0071",
+    "brand": "S2Dee Fresh",
+    "name": "Multigrain Bread",
+    "size": "250 g",
+    "price": 78,
+    "mrp": 89,
+    "discount": 12,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Multigrain%20Bread",
+    "rating": 3.9,
+    "stock": 15,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0072",
+    "brand": "Daily Good",
+    "name": "Donut",
+    "size": "100 g",
+    "price": 294,
+    "mrp": 576,
+    "discount": 49,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Donut",
+    "rating": 4.2,
+    "stock": 23,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0073",
+    "brand": "Urban Harvest",
+    "name": "Cupcake",
+    "size": "1 kg",
+    "price": 333,
+    "mrp": 366,
+    "discount": 9,
+    "category": "Bakery",
+    "image": "https://placehold.co/520x390/fff1d8/8a5a17.png?text=Cupcake",
+    "rating": 4.5,
+    "stock": 42,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0074",
+    "brand": "Quick Pick",
+    "name": "Chicken Curry Cut",
+    "size": "Pack of 4",
+    "price": 205,
+    "mrp": 263,
+    "discount": 22,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Chicken%20Curry%20Cut",
+    "rating": 4.1,
+    "stock": 42,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0075",
+    "brand": "PureNest",
+    "name": "Chicken Breast",
+    "size": "1 L",
+    "price": 189,
+    "mrp": 242,
+    "discount": 22,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Chicken%20Breast",
+    "rating": 3.9,
+    "stock": 26,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0076",
+    "brand": "S2Dee Fresh",
+    "name": "Eggs 12 Pack",
+    "size": "500 ml",
+    "price": 184,
+    "mrp": 239,
+    "discount": 23,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Eggs%2012%20Pack",
+    "rating": 3.8,
+    "stock": 17,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0077",
+    "brand": "Daily Good",
+    "name": "Fish Fillet",
+    "size": "500 ml",
+    "price": 190,
+    "mrp": 253,
+    "discount": 25,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Fish%20Fillet",
+    "rating": 3.8,
+    "stock": 15,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0078",
+    "brand": "Urban Harvest",
+    "name": "Prawns",
+    "size": "250 g",
+    "price": 152,
+    "mrp": 197,
+    "discount": 23,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Prawns",
+    "rating": 4.7,
+    "stock": 65,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0079",
+    "brand": "Home Pantry",
+    "name": "Mutton Curry Cut",
+    "size": "1 kg",
+    "price": 279,
+    "mrp": 436,
+    "discount": 36,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Mutton%20Curry%20Cut",
+    "rating": 4.5,
+    "stock": 60,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0080",
+    "brand": "Quick Pick",
+    "name": "Chicken Sausage",
+    "size": "1 kg",
+    "price": 285,
+    "mrp": 460,
+    "discount": 38,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Chicken%20Sausage",
+    "rating": 4.5,
+    "stock": 58,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0081",
+    "brand": "PureNest",
+    "name": "Fish Steak",
+    "size": "Pack of 4",
+    "price": 247,
+    "mrp": 386,
+    "discount": 36,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Fish%20Steak",
+    "rating": 4.1,
+    "stock": 28,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0082",
+    "brand": "S2Dee Fresh",
+    "name": "Country Eggs",
+    "size": "500 g",
+    "price": 286,
+    "mrp": 485,
+    "discount": 41,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Country%20Eggs",
+    "rating": 4.4,
+    "stock": 47,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0083",
+    "brand": "Daily Good",
+    "name": "Chicken Wings",
+    "size": "1 pc",
+    "price": 314,
+    "mrp": 571,
+    "discount": 45,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Chicken%20Wings",
+    "rating": 4.6,
+    "stock": 59,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0084",
+    "brand": "Urban Harvest",
+    "name": "Chicken Mince",
+    "size": "500 ml",
+    "price": 331,
+    "mrp": 637,
+    "discount": 48,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Chicken%20Mince",
+    "rating": 4.7,
+    "stock": 64,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0085",
+    "brand": "Home Pantry",
+    "name": "Fish Curry Cut",
+    "size": "Pack of 2",
+    "price": 39,
+    "mrp": 43,
+    "discount": 7,
+    "category": "Meat",
+    "image": "https://placehold.co/520x390/fff0f0/b03236.png?text=Fish%20Curry%20Cut",
+    "rating": 4.9,
+    "stock": 76,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0086",
+    "brand": "Home Pantry",
+    "name": "Mineral Water",
+    "size": "1 pc",
+    "price": 161,
+    "mrp": 196,
+    "discount": 18,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Mineral%20Water",
+    "rating": 3.7,
+    "stock": 14,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0087",
+    "brand": "Quick Pick",
+    "name": "Orange Juice",
+    "size": "1 pc",
+    "price": 167,
+    "mrp": 209,
+    "discount": 20,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Orange%20Juice",
+    "rating": 3.7,
+    "stock": 12,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0088",
+    "brand": "PureNest",
+    "name": "Tender Coconut Water",
+    "size": "1 pc",
+    "price": 272,
+    "mrp": 394,
+    "discount": 31,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Tender%20Coconut%20Water",
+    "rating": 4.6,
+    "stock": 73,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0089",
+    "brand": "S2Dee Fresh",
+    "name": "Soda",
+    "size": "Pack of 2",
+    "price": 113,
+    "mrp": 138,
+    "discount": 18,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Soda",
+    "rating": 4.4,
+    "stock": 46,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0090",
+    "brand": "Daily Good",
+    "name": "Lemon Drink",
+    "size": "1 L",
+    "price": 207,
+    "mrp": 288,
+    "discount": 28,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Lemon%20Drink",
+    "rating": 3.9,
+    "stock": 20,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0091",
+    "brand": "Urban Harvest",
+    "name": "Cold Coffee",
+    "size": "Pack of 2",
+    "price": 224,
+    "mrp": 325,
+    "discount": 31,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Cold%20Coffee",
+    "rating": 4,
+    "stock": 25,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0092",
+    "brand": "Home Pantry",
+    "name": "Green Tea",
+    "size": "1 L",
+    "price": 219,
+    "mrp": 322,
+    "discount": 32,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Green%20Tea",
+    "rating": 3.9,
+    "stock": 16,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0093",
+    "brand": "Quick Pick",
+    "name": "Energy Drink",
+    "size": "250 g",
+    "price": 269,
+    "mrp": 434,
+    "discount": 38,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Energy%20Drink",
+    "rating": 4.3,
+    "stock": 42,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0094",
+    "brand": "PureNest",
+    "name": "Apple Juice",
+    "size": "250 g",
+    "price": 275,
+    "mrp": 458,
+    "discount": 40,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Apple%20Juice",
+    "rating": 4.3,
+    "stock": 40,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0095",
+    "brand": "S2Dee Fresh",
+    "name": "Iced Tea",
+    "size": "Pack of 4",
+    "price": 259,
+    "mrp": 432,
+    "discount": 40,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Iced%20Tea",
+    "rating": 4.1,
+    "stock": 24,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0096",
+    "brand": "Daily Good",
+    "name": "Mango Drink",
+    "size": "1 kg",
+    "price": 309,
+    "mrp": 572,
+    "discount": 46,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Mango%20Drink",
+    "rating": 4.5,
+    "stock": 50,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0097",
+    "brand": "Urban Harvest",
+    "name": "Tonic Water",
+    "size": "1 pc",
+    "price": 326,
+    "mrp": 639,
+    "discount": 49,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Tonic%20Water",
+    "rating": 4.6,
+    "stock": 55,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0098",
+    "brand": "Home Pantry",
+    "name": "Cola",
+    "size": "Pack of 2",
+    "price": 266,
+    "mrp": 484,
+    "discount": 45,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Cola",
+    "rating": 4,
+    "stock": 11,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0099",
+    "brand": "Quick Pick",
+    "name": "Lime Soda",
+    "size": "1 pc",
+    "price": 18,
+    "mrp": 22,
+    "discount": 8,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Lime%20Soda",
+    "rating": 4.6,
+    "stock": 51,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0100",
+    "brand": "PureNest",
+    "name": "Aloe Drink",
+    "size": "1 L",
+    "price": 46,
+    "mrp": 52,
+    "discount": 12,
+    "category": "Beverages",
+    "image": "https://placehold.co/520x390/e9f7fb/12748a.png?text=Aloe%20Drink",
+    "rating": 4.8,
+    "stock": 63,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0101",
+    "brand": "Daily Good",
+    "name": "Sona Masoori Rice",
+    "size": "Pack of 4",
+    "price": 205,
+    "mrp": 263,
+    "discount": 22,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Sona%20Masoori%20Rice",
+    "rating": 4.1,
+    "stock": 42,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0102",
+    "brand": "Urban Harvest",
+    "name": "Basmati Rice",
+    "size": "1 pc",
+    "price": 167,
+    "mrp": 209,
+    "discount": 20,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Basmati%20Rice",
+    "rating": 3.7,
+    "stock": 12,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0103",
+    "brand": "Home Pantry",
+    "name": "Wheat Atta",
+    "size": "1 kg",
+    "price": 162,
+    "mrp": 205,
+    "discount": 21,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Wheat%20Atta",
+    "rating": 4.9,
+    "stock": 3,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0104",
+    "brand": "Quick Pick",
+    "name": "Toor Dal",
+    "size": "500 g",
+    "price": 157,
+    "mrp": 201,
+    "discount": 22,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Toor%20Dal",
+    "rating": 4.8,
+    "stock": 74,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0105",
+    "brand": "PureNest",
+    "name": "Moong Dal",
+    "size": "1 pc",
+    "price": 185,
+    "mrp": 250,
+    "discount": 26,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Moong%20Dal",
+    "rating": 3.7,
+    "stock": 6,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0106",
+    "brand": "S2Dee Fresh",
+    "name": "Sugar",
+    "size": "250 g",
+    "price": 158,
+    "mrp": 211,
+    "discount": 25,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Sugar",
+    "rating": 4.7,
+    "stock": 63,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0107",
+    "brand": "Daily Good",
+    "name": "Salt",
+    "size": "250 g",
+    "price": 164,
+    "mrp": 225,
+    "discount": 27,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Salt",
+    "rating": 4.7,
+    "stock": 61,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0108",
+    "brand": "Urban Harvest",
+    "name": "Besan",
+    "size": "1 kg",
+    "price": 192,
+    "mrp": 278,
+    "discount": 31,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Besan",
+    "rating": 4.9,
+    "stock": 73,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0109",
+    "brand": "Home Pantry",
+    "name": "Poha",
+    "size": "1 kg",
+    "price": 198,
+    "mrp": 296,
+    "discount": 33,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Poha",
+    "rating": 4.9,
+    "stock": 71,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0110",
+    "brand": "Quick Pick",
+    "name": "Sooji",
+    "size": "500 ml",
+    "price": 226,
+    "mrp": 359,
+    "discount": 37,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Sooji",
+    "rating": 3.8,
+    "stock": 3,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0111",
+    "brand": "PureNest",
+    "name": "Ragi Flour",
+    "size": "500 g",
+    "price": 298,
+    "mrp": 542,
+    "discount": 45,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Ragi%20Flour",
+    "rating": 4.4,
+    "stock": 43,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0112",
+    "brand": "S2Dee Fresh",
+    "name": "Jaggery",
+    "size": "100 g",
+    "price": 282,
+    "mrp": 513,
+    "discount": 45,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Jaggery",
+    "rating": 4.2,
+    "stock": 27,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0113",
+    "brand": "Daily Good",
+    "name": "Maida",
+    "size": "Pack of 4",
+    "price": 277,
+    "mrp": 513,
+    "discount": 46,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Maida",
+    "rating": 4.1,
+    "stock": 18,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0114",
+    "brand": "Urban Harvest",
+    "name": "Urad Dal",
+    "size": "1 kg",
+    "price": 327,
+    "mrp": 352,
+    "discount": 7,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Urad%20Dal",
+    "rating": 4.5,
+    "stock": 44,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0115",
+    "brand": "Home Pantry",
+    "name": "Chana Dal",
+    "size": "500 ml",
+    "price": 35,
+    "mrp": 39,
+    "discount": 11,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Chana%20Dal",
+    "rating": 4.7,
+    "stock": 56,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0116",
+    "brand": "Quick Pick",
+    "name": "Groundnut",
+    "size": "1 L",
+    "price": 52,
+    "mrp": 60,
+    "discount": 14,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Groundnut",
+    "rating": 4.8,
+    "stock": 61,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0117",
+    "brand": "PureNest",
+    "name": "Cashew",
+    "size": "1 pc",
+    "price": 36,
+    "mrp": 42,
+    "discount": 14,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Cashew",
+    "rating": 4.6,
+    "stock": 45,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0118",
+    "brand": "S2Dee Fresh",
+    "name": "Almonds",
+    "size": "1 L",
+    "price": 64,
+    "mrp": 78,
+    "discount": 18,
+    "category": "Staples",
+    "image": "https://placehold.co/520x390/f6f1df/7a6117.png?text=Almonds",
+    "rating": 4.8,
+    "stock": 57,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0119",
+    "brand": "S2Dee Fresh",
+    "name": "Potato Chips",
+    "size": "1 kg",
+    "price": 150,
+    "mrp": 181,
+    "discount": 17,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Potato%20Chips",
+    "rating": 4.9,
+    "stock": 7,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0120",
+    "brand": "Daily Good",
+    "name": "Nachos",
+    "size": "Pack of 2",
+    "price": 101,
+    "mrp": 117,
+    "discount": 14,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Nachos",
+    "rating": 4.4,
+    "stock": 50,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0121",
+    "brand": "Urban Harvest",
+    "name": "Khakhra",
+    "size": "100 g",
+    "price": 129,
+    "mrp": 157,
+    "discount": 18,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Khakhra",
+    "rating": 4.6,
+    "stock": 62,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0122",
+    "brand": "Home Pantry",
+    "name": "Mixture",
+    "size": "250 g",
+    "price": 146,
+    "mrp": 185,
+    "discount": 21,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Mixture",
+    "rating": 4.7,
+    "stock": 67,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0123",
+    "brand": "Quick Pick",
+    "name": "Popcorn",
+    "size": "500 g",
+    "price": 163,
+    "mrp": 214,
+    "discount": 24,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Popcorn",
+    "rating": 4.8,
+    "stock": 72,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0124",
+    "brand": "PureNest",
+    "name": "Protein Bar",
+    "size": "Pack of 2",
+    "price": 224,
+    "mrp": 325,
+    "discount": 31,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Protein%20Bar",
+    "rating": 4,
+    "stock": 25,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0125",
+    "brand": "S2Dee Fresh",
+    "name": "Cream Biscuits",
+    "size": "500 g",
+    "price": 274,
+    "mrp": 435,
+    "discount": 37,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Cream%20Biscuits",
+    "rating": 4.4,
+    "stock": 51,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0126",
+    "brand": "Daily Good",
+    "name": "Dark Chocolate",
+    "size": "1 kg",
+    "price": 291,
+    "mrp": 485,
+    "discount": 40,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Dark%20Chocolate",
+    "rating": 4.5,
+    "stock": 56,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0127",
+    "brand": "Urban Harvest",
+    "name": "Namkeen",
+    "size": "1 L",
+    "price": 231,
+    "mrp": 361,
+    "discount": 36,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Namkeen",
+    "rating": 3.9,
+    "stock": 12,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0128",
+    "brand": "Home Pantry",
+    "name": "Wafers",
+    "size": "1 L",
+    "price": 237,
+    "mrp": 382,
+    "discount": 38,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Wafers",
+    "rating": 3.9,
+    "stock": 10,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0129",
+    "brand": "Quick Pick",
+    "name": "Cup Noodles",
+    "size": "1 kg",
+    "price": 309,
+    "mrp": 572,
+    "discount": 46,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Cup%20Noodles",
+    "rating": 4.5,
+    "stock": 50,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0130",
+    "brand": "PureNest",
+    "name": "Trail Mix",
+    "size": "500 g",
+    "price": 304,
+    "mrp": 574,
+    "discount": 47,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Trail%20Mix",
+    "rating": 4.4,
+    "stock": 41,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0131",
+    "brand": "S2Dee Fresh",
+    "name": "Murukku",
+    "size": "250 g",
+    "price": 299,
+    "mrp": 575,
+    "discount": 48,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Murukku",
+    "rating": 4.3,
+    "stock": 32,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0132",
+    "brand": "Daily Good",
+    "name": "Corn Puffs",
+    "size": "500 ml",
+    "price": 29,
+    "mrp": 33,
+    "discount": 9,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Corn%20Puffs",
+    "rating": 4.7,
+    "stock": 58,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0133",
+    "brand": "Urban Harvest",
+    "name": "Cookies Choco",
+    "size": "100 g",
+    "price": 79,
+    "mrp": 93,
+    "discount": 15,
+    "category": "Snacks",
+    "image": "https://placehold.co/520x390/fff5e6/b76016.png?text=Cookies%20Choco",
+    "rating": 3.8,
+    "stock": 4,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0134",
+    "brand": "S2Dee Fresh",
+    "name": "Hand Wash",
+    "size": "100 g",
+    "price": 117,
+    "mrp": 136,
+    "discount": 14,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Hand%20Wash",
+    "rating": 4.6,
+    "stock": 66,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0135",
+    "brand": "Daily Good",
+    "name": "Body Lotion",
+    "size": "1 kg",
+    "price": 156,
+    "mrp": 193,
+    "discount": 19,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Body%20Lotion",
+    "rating": 4.9,
+    "stock": 5,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0136",
+    "brand": "Urban Harvest",
+    "name": "Face Wash",
+    "size": "500 g",
+    "price": 151,
+    "mrp": 189,
+    "discount": 20,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Face%20Wash",
+    "rating": 4.8,
+    "stock": 76,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0137",
+    "brand": "Home Pantry",
+    "name": "Shampoo",
+    "size": "250 g",
+    "price": 146,
+    "mrp": 185,
+    "discount": 21,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Shampoo",
+    "rating": 4.7,
+    "stock": 67,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0138",
+    "brand": "Quick Pick",
+    "name": "Conditioner",
+    "size": "1 L",
+    "price": 207,
+    "mrp": 288,
+    "discount": 28,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Conditioner",
+    "rating": 3.9,
+    "stock": 20,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0139",
+    "brand": "PureNest",
+    "name": "Toothpaste",
+    "size": "1 L",
+    "price": 213,
+    "mrp": 304,
+    "discount": 30,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Toothpaste",
+    "rating": 3.9,
+    "stock": 18,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0140",
+    "brand": "S2Dee Fresh",
+    "name": "Soap Bar",
+    "size": "500 ml",
+    "price": 208,
+    "mrp": 301,
+    "discount": 31,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Soap%20Bar",
+    "rating": 3.8,
+    "stock": 9,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0141",
+    "brand": "Daily Good",
+    "name": "Deodorant",
+    "size": "Pack of 2",
+    "price": 236,
+    "mrp": 363,
+    "discount": 35,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Deodorant",
+    "rating": 4,
+    "stock": 21,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0142",
+    "brand": "Urban Harvest",
+    "name": "Hair Oil",
+    "size": "Pack of 2",
+    "price": 242,
+    "mrp": 384,
+    "discount": 37,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Hair%20Oil",
+    "rating": 4,
+    "stock": 19,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0143",
+    "brand": "Home Pantry",
+    "name": "Sunscreen",
+    "size": "100 g",
+    "price": 270,
+    "mrp": 458,
+    "discount": 41,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Sunscreen",
+    "rating": 4.2,
+    "stock": 31,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0144",
+    "brand": "Quick Pick",
+    "name": "Body Wash",
+    "size": "250 g",
+    "price": 287,
+    "mrp": 513,
+    "discount": 44,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Body%20Wash",
+    "rating": 4.3,
+    "stock": 36,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0145",
+    "brand": "PureNest",
+    "name": "Face Cream",
+    "size": "1 kg",
+    "price": 315,
+    "mrp": 606,
+    "discount": 48,
+    "category": "Beauty",
+    "image": "https://placehold.co/520x390/f7efff/7140a4.png?text=Face%20Cream",
+    "rating": 4.5,
+    "stock": 48,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0146",
+    "brand": "Urban Harvest",
+    "name": "Dishwash Liquid",
+    "size": "1 L",
+    "price": 183,
+    "mrp": 229,
+    "discount": 20,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Dishwash%20Liquid",
+    "rating": 3.9,
+    "stock": 28,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0147",
+    "brand": "Home Pantry",
+    "name": "Floor Cleaner",
+    "size": "500 ml",
+    "price": 178,
+    "mrp": 225,
+    "discount": 21,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Floor%20Cleaner",
+    "rating": 3.8,
+    "stock": 19,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0148",
+    "brand": "Quick Pick",
+    "name": "Laundry Detergent",
+    "size": "250 g",
+    "price": 239,
+    "mrp": 332,
+    "discount": 28,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Laundry%20Detergent",
+    "rating": 4.3,
+    "stock": 52,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0149",
+    "brand": "PureNest",
+    "name": "Toilet Cleaner",
+    "size": "Pack of 4",
+    "price": 223,
+    "mrp": 310,
+    "discount": 28,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Toilet%20Cleaner",
+    "rating": 4.1,
+    "stock": 36,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0150",
+    "brand": "S2Dee Fresh",
+    "name": "Glass Cleaner",
+    "size": "Pack of 4",
+    "price": 229,
+    "mrp": 327,
+    "discount": 30,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Glass%20Cleaner",
+    "rating": 4.1,
+    "stock": 34,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0151",
+    "brand": "Daily Good",
+    "name": "Garbage Bags",
+    "size": "Pack of 4",
+    "price": 235,
+    "mrp": 346,
+    "discount": 32,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Garbage%20Bags",
+    "rating": 4.1,
+    "stock": 32,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0152",
+    "brand": "Urban Harvest",
+    "name": "Scrub Pads",
+    "size": "Pack of 2",
+    "price": 230,
+    "mrp": 343,
+    "discount": 33,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Scrub%20Pads",
+    "rating": 4,
+    "stock": 23,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0153",
+    "brand": "Home Pantry",
+    "name": "Fabric Softener",
+    "size": "1 pc",
+    "price": 302,
+    "mrp": 512,
+    "discount": 41,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Fabric%20Softener",
+    "rating": 4.6,
+    "stock": 63,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0154",
+    "brand": "Quick Pick",
+    "name": "Room Freshener",
+    "size": "1 pc",
+    "price": 308,
+    "mrp": 540,
+    "discount": 43,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Room%20Freshener",
+    "rating": 4.6,
+    "stock": 61,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0155",
+    "brand": "PureNest",
+    "name": "Disinfectant Spray",
+    "size": "100 g",
+    "price": 49,
+    "mrp": 53,
+    "discount": 5,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Disinfectant%20Spray",
+    "rating": 3.8,
+    "stock": 14,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0156",
+    "brand": "S2Dee Fresh",
+    "name": "Kitchen Cleaner",
+    "size": "Pack of 2",
+    "price": 33,
+    "mrp": 37,
+    "discount": 5,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Kitchen%20Cleaner",
+    "rating": 4.9,
+    "stock": 78,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0157",
+    "brand": "Daily Good",
+    "name": "Mop Refill",
+    "size": "1 kg",
+    "price": 315,
+    "mrp": 606,
+    "discount": 48,
+    "category": "Cleaning",
+    "image": "https://placehold.co/520x390/eef8f5/147560.png?text=Mop%20Refill",
+    "rating": 4.5,
+    "stock": 48,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0158",
+    "brand": "Daily Good",
+    "name": "Sunflower Oil",
+    "size": "1 pc",
+    "price": 161,
+    "mrp": 196,
+    "discount": 18,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Sunflower%20Oil",
+    "rating": 3.7,
+    "stock": 14,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0159",
+    "brand": "Urban Harvest",
+    "name": "Olive Oil",
+    "size": "250 g",
+    "price": 134,
+    "mrp": 161,
+    "discount": 17,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Olive%20Oil",
+    "rating": 4.7,
+    "stock": 71,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0160",
+    "brand": "Home Pantry",
+    "name": "Mustard Oil",
+    "size": "1 pc",
+    "price": 173,
+    "mrp": 222,
+    "discount": 22,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Mustard%20Oil",
+    "rating": 3.7,
+    "stock": 10,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0161",
+    "brand": "Quick Pick",
+    "name": "Garam Masala",
+    "size": "1 L",
+    "price": 201,
+    "mrp": 272,
+    "discount": 26,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Garam%20Masala",
+    "rating": 3.9,
+    "stock": 22,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0162",
+    "brand": "PureNest",
+    "name": "Turmeric Powder",
+    "size": "250 g",
+    "price": 251,
+    "mrp": 369,
+    "discount": 32,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Turmeric%20Powder",
+    "rating": 4.3,
+    "stock": 48,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0163",
+    "brand": "S2Dee Fresh",
+    "name": "Chilli Powder",
+    "size": "100 g",
+    "price": 246,
+    "mrp": 367,
+    "discount": 33,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Chilli%20Powder",
+    "rating": 4.2,
+    "stock": 39,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0164",
+    "brand": "Daily Good",
+    "name": "Coriander Powder",
+    "size": "1 pc",
+    "price": 296,
+    "mrp": 485,
+    "discount": 39,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Coriander%20Powder",
+    "rating": 4.6,
+    "stock": 65,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0165",
+    "brand": "Urban Harvest",
+    "name": "Pasta",
+    "size": "1 kg",
+    "price": 192,
+    "mrp": 278,
+    "discount": 31,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Pasta",
+    "rating": 4.9,
+    "stock": 73,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0166",
+    "brand": "Home Pantry",
+    "name": "Tomato Ketchup",
+    "size": "1 pc",
+    "price": 308,
+    "mrp": 540,
+    "discount": 43,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Tomato%20Ketchup",
+    "rating": 4.6,
+    "stock": 61,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0167",
+    "brand": "Quick Pick",
+    "name": "Vinegar",
+    "size": "Pack of 2",
+    "price": 248,
+    "mrp": 407,
+    "discount": 39,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Vinegar",
+    "rating": 4,
+    "stock": 17,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0168",
+    "brand": "PureNest",
+    "name": "Soy Sauce",
+    "size": "250 g",
+    "price": 287,
+    "mrp": 513,
+    "discount": 44,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Soy%20Sauce",
+    "rating": 4.3,
+    "stock": 36,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0169",
+    "brand": "S2Dee Fresh",
+    "name": "Coconut Milk",
+    "size": "500 ml",
+    "price": 337,
+    "mrp": 355,
+    "discount": 5,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Coconut%20Milk",
+    "rating": 4.7,
+    "stock": 62,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0170",
+    "brand": "Daily Good",
+    "name": "Baking Powder",
+    "size": "Pack of 2",
+    "price": 45,
+    "mrp": 49,
+    "discount": 9,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Baking%20Powder",
+    "rating": 4.9,
+    "stock": 74,
+    "tags": [
+      "Daily",
+      "Budget",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0171",
+    "brand": "Urban Harvest",
+    "name": "Noodles Masala",
+    "size": "100 g",
+    "price": 73,
+    "mrp": 84,
+    "discount": 13,
+    "category": "Cooking",
+    "image": "https://placehold.co/520x390/f7f0e9/7b5030.png?text=Noodles%20Masala",
+    "rating": 3.8,
+    "stock": 6,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0172",
+    "brand": "S2Dee Fresh",
+    "name": "Frozen Green Peas",
+    "size": "Pack of 4",
+    "price": 205,
+    "mrp": 263,
+    "discount": 22,
+    "category": "Frozen",
+    "image": "https://placehold.co/520x390/eef7ff/2d6f9f.png?text=Frozen%20Green%20Peas",
+    "rating": 4.1,
+    "stock": 42,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0173",
+    "brand": "Daily Good",
+    "name": "French Fries",
+    "size": "1 pc",
+    "price": 167,
+    "mrp": 209,
+    "discount": 20,
+    "category": "Frozen",
+    "image": "https://placehold.co/520x390/eef7ff/2d6f9f.png?text=French%20Fries",
+    "rating": 3.7,
+    "stock": 12,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0174",
+    "brand": "Urban Harvest",
+    "name": "Veg Nuggets",
+    "size": "1 pc",
+    "price": 173,
+    "mrp": 222,
+    "discount": 22,
+    "category": "Frozen",
+    "image": "https://placehold.co/520x390/eef7ff/2d6f9f.png?text=Veg%20Nuggets",
+    "rating": 3.7,
+    "stock": 10,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0175",
+    "brand": "Home Pantry",
+    "name": "Chicken Nuggets",
+    "size": "100 g",
+    "price": 234,
+    "mrp": 330,
+    "discount": 29,
+    "category": "Frozen",
+    "image": "https://placehold.co/520x390/eef7ff/2d6f9f.png?text=Chicken%20Nuggets",
+    "rating": 4.2,
+    "stock": 43,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0176",
+    "brand": "Quick Pick",
+    "name": "Frozen Paratha",
+    "size": "100 g",
+    "price": 240,
+    "mrp": 348,
+    "discount": 31,
+    "category": "Frozen",
+    "image": "https://placehold.co/520x390/eef7ff/2d6f9f.png?text=Frozen%20Paratha",
+    "rating": 4.2,
+    "stock": 41,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0177",
+    "brand": "PureNest",
+    "name": "Ice Cream Tub",
+    "size": "100 g",
+    "price": 246,
+    "mrp": 367,
+    "discount": 33,
+    "category": "Frozen",
+    "image": "https://placehold.co/520x390/eef7ff/2d6f9f.png?text=Ice%20Cream%20Tub",
+    "rating": 4.2,
+    "stock": 39,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0178",
+    "brand": "S2Dee Fresh",
+    "name": "Frozen Corn",
+    "size": "Pack of 4",
+    "price": 241,
+    "mrp": 365,
+    "discount": 34,
+    "category": "Frozen",
+    "image": "https://placehold.co/520x390/eef7ff/2d6f9f.png?text=Frozen%20Corn",
+    "rating": 4.1,
+    "stock": 30,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0179",
+    "brand": "Daily Good",
+    "name": "Spring Rolls",
+    "size": "250 g",
+    "price": 269,
+    "mrp": 434,
+    "discount": 38,
+    "category": "Frozen",
+    "image": "https://placehold.co/520x390/eef7ff/2d6f9f.png?text=Spring%20Rolls",
+    "rating": 4.3,
+    "stock": 42,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0180",
+    "brand": "Urban Harvest",
+    "name": "Cheese Sticks",
+    "size": "1 kg",
+    "price": 297,
+    "mrp": 512,
+    "discount": 42,
+    "category": "Frozen",
+    "image": "https://placehold.co/520x390/eef7ff/2d6f9f.png?text=Cheese%20Sticks",
+    "rating": 4.5,
+    "stock": 54,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0181",
+    "brand": "Home Pantry",
+    "name": "Frozen Berries",
+    "size": "500 ml",
+    "price": 325,
+    "mrp": 602,
+    "discount": 46,
+    "category": "Frozen",
+    "image": "https://placehold.co/520x390/eef7ff/2d6f9f.png?text=Frozen%20Berries",
+    "rating": 4.7,
+    "stock": 66,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0182",
+    "brand": "Urban Harvest",
+    "name": "Dog Food",
+    "size": "Pack of 4",
+    "price": 106,
+    "mrp": 122,
+    "discount": 13,
+    "category": "Pet Care",
+    "image": "https://placehold.co/520x390/f3f0ff/5a4ca0.png?text=Dog%20Food",
+    "rating": 4.5,
+    "stock": 59,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0183",
+    "brand": "Home Pantry",
+    "name": "Cat Food",
+    "size": "100 g",
+    "price": 123,
+    "mrp": 146,
+    "discount": 16,
+    "category": "Pet Care",
+    "image": "https://placehold.co/520x390/f3f0ff/5a4ca0.png?text=Cat%20Food",
+    "rating": 4.6,
+    "stock": 64,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0184",
+    "brand": "Quick Pick",
+    "name": "Pet Shampoo",
+    "size": "1 pc",
+    "price": 173,
+    "mrp": 222,
+    "discount": 22,
+    "category": "Pet Care",
+    "image": "https://placehold.co/520x390/f3f0ff/5a4ca0.png?text=Pet%20Shampoo",
+    "rating": 3.7,
+    "stock": 10,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0185",
+    "brand": "PureNest",
+    "name": "Dog Treats",
+    "size": "1 pc",
+    "price": 179,
+    "mrp": 236,
+    "discount": 24,
+    "category": "Pet Care",
+    "image": "https://placehold.co/520x390/f3f0ff/5a4ca0.png?text=Dog%20Treats",
+    "rating": 3.7,
+    "stock": 8,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0186",
+    "brand": "S2Dee Fresh",
+    "name": "Cat Litter",
+    "size": "500 ml",
+    "price": 196,
+    "mrp": 268,
+    "discount": 27,
+    "category": "Pet Care",
+    "image": "https://placehold.co/520x390/f3f0ff/5a4ca0.png?text=Cat%20Litter",
+    "rating": 3.8,
+    "stock": 13,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0187",
+    "brand": "Daily Good",
+    "name": "Pet Bowl",
+    "size": "1 pc",
+    "price": 191,
+    "mrp": 265,
+    "discount": 28,
+    "category": "Pet Care",
+    "image": "https://placehold.co/520x390/f3f0ff/5a4ca0.png?text=Pet%20Bowl",
+    "rating": 3.7,
+    "stock": 4,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0188",
+    "brand": "Urban Harvest",
+    "name": "Puppy Food",
+    "size": "Pack of 2",
+    "price": 230,
+    "mrp": 343,
+    "discount": 33,
+    "category": "Pet Care",
+    "image": "https://placehold.co/520x390/f3f0ff/5a4ca0.png?text=Puppy%20Food",
+    "rating": 4,
+    "stock": 23,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0189",
+    "brand": "Home Pantry",
+    "name": "Chew Sticks",
+    "size": "100 g",
+    "price": 258,
+    "mrp": 410,
+    "discount": 37,
+    "category": "Pet Care",
+    "image": "https://placehold.co/520x390/f3f0ff/5a4ca0.png?text=Chew%20Sticks",
+    "rating": 4.2,
+    "stock": 35,
+    "tags": [
+      "Deal",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0190",
+    "brand": "Quick Pick",
+    "name": "Baby Wipes",
+    "size": "250 g",
+    "price": 128,
+    "mrp": 151,
+    "discount": 15,
+    "category": "Baby",
+    "image": "https://placehold.co/520x390/fff0f8/b33f7a.png?text=Baby%20Wipes",
+    "rating": 4.7,
+    "stock": 73,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0191",
+    "brand": "PureNest",
+    "name": "Diapers",
+    "size": "Pack of 4",
+    "price": 112,
+    "mrp": 132,
+    "discount": 15,
+    "category": "Baby",
+    "image": "https://placehold.co/520x390/fff0f8/b33f7a.png?text=Diapers",
+    "rating": 4.5,
+    "stock": 57,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0192",
+    "brand": "S2Dee Fresh",
+    "name": "Baby Lotion",
+    "size": "1 pc",
+    "price": 173,
+    "mrp": 222,
+    "discount": 22,
+    "category": "Baby",
+    "image": "https://placehold.co/520x390/fff0f8/b33f7a.png?text=Baby%20Lotion",
+    "rating": 3.7,
+    "stock": 10,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0193",
+    "brand": "Daily Good",
+    "name": "Baby Shampoo",
+    "size": "1 L",
+    "price": 201,
+    "mrp": 272,
+    "discount": 26,
+    "category": "Baby",
+    "image": "https://placehold.co/520x390/fff0f8/b33f7a.png?text=Baby%20Shampoo",
+    "rating": 3.9,
+    "stock": 22,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0194",
+    "brand": "Urban Harvest",
+    "name": "Baby Cereal",
+    "size": "1 L",
+    "price": 207,
+    "mrp": 288,
+    "discount": 28,
+    "category": "Baby",
+    "image": "https://placehold.co/520x390/fff0f8/b33f7a.png?text=Baby%20Cereal",
+    "rating": 3.9,
+    "stock": 20,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  },
+  {
+    "id": "sku_0195",
+    "brand": "Home Pantry",
+    "name": "Feeding Bottle",
+    "size": "250 g",
+    "price": 257,
+    "mrp": 389,
+    "discount": 34,
+    "category": "Baby",
+    "image": "https://placehold.co/520x390/fff0f8/b33f7a.png?text=Feeding%20Bottle",
+    "rating": 4.3,
+    "stock": 46,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Tomorrow"
+  },
+  {
+    "id": "sku_0196",
+    "brand": "Quick Pick",
+    "name": "Baby Soap",
+    "size": "1 L",
+    "price": 219,
+    "mrp": 322,
+    "discount": 32,
+    "category": "Baby",
+    "image": "https://placehold.co/520x390/fff0f8/b33f7a.png?text=Baby%20Soap",
+    "rating": 3.9,
+    "stock": 16,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "10-20 mins"
+  },
+  {
+    "id": "sku_0197",
+    "brand": "PureNest",
+    "name": "Baby Oil",
+    "size": "1 L",
+    "price": 225,
+    "mrp": 341,
+    "discount": 34,
+    "category": "Baby",
+    "image": "https://placehold.co/520x390/fff0f8/b33f7a.png?text=Baby%20Oil",
+    "rating": 3.9,
+    "stock": 14,
+    "tags": [
+      "Daily",
+      "Premium",
+      "Pantry"
+    ],
+    "eta": "Today"
+  }
+]
