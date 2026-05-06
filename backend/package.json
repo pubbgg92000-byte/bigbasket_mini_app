@@ -1,0 +1,30 @@
+{
+  "name": "@bb-mini/backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "check": "tsc --noEmit",
+    "build": "tsc --noEmit && tsup src/server.ts --format esm --out-dir dist"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.0",
+    "@fastify/env": "^5.0.0",
+    "axios": "^1.8.0",
+    "better-sqlite3": "^11.0.0",
+    "dotenv": "^16.4.0",
+    "fastify": "^5.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "telegraf": "^4.16.3",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "latest",
+    "@types/jsonwebtoken": "latest",
+    "@types/node": "latest",
+    "tsx": "^4.19.0",
+    "tsup": "latest",
+    "typescript": "^5.6.0"
+  }
+}

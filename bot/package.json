@@ -1,0 +1,24 @@
+{
+  "name": "bigbasket-bot",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch index.ts",
+    "check": "tsc --noEmit",
+    "build": "tsc --noEmit && tsup index.ts --format esm --out-dir dist",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.8.0",
+    "dotenv": "^16.4.0",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "^4.19.0",
+    "tsup": "latest",
+    "typescript": "^5.6.0"
+  }
+}
+
